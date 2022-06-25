@@ -31,9 +31,3 @@ Esto habría de ser compatible con el ya existente manejo del ciclo día-noche, 
 la temperatura del color, lo cual suponía un problema. Además, también era necesario crear nuevos
 edificios y elementos que se viesen al avanzar. Tras determinar que haría falta demasiado tiempo y
 esfuerzo, se decidió descartar dicha característica, pero queda en el tintero para posteriores mejoras.
-
-# COVID-19
-Otro problema no menos importante y que cabe la pena señalar es que en la segunda semana
-caí enfermo, probablemente de COVID-19, lo que me retrasó mucho en la realización del trabajo,
-por lo que al final no he podido dedicarle todo el tiempo que me hubiera gustado (aunque no deja
-de ser bastante).
