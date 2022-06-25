@@ -1,5 +1,4 @@
-DriiveR es un juego controlado por voz realizado íntegramente por Juan de la Cruz Caravaca
-Guerrero, alumno de Desarrollo de Sistemas Hipermedia 2021-2022 en la Universidad de Cádiz. El
+DriiveR es un juego controlado por voz. El
 planteamiento es sencillo. En pantalla se muestra un coche circulando por una carretera. Imágenes
 de señales de tráfico van apareciendo, y el objetivo del usuario es decir su nombre. Las imágenes
 aparecen en puntos aleatorios de la pantalla, y a medida que el jugador progresa, se van haciendo
