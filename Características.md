@@ -1,4 +1,4 @@
-A continuación se describe el funcionamiento general del juego. El control de ´este es exclusivamente por voz, no siendo necesario ning´un otro controlador.
+A continuación se describe el funcionamiento general del juego. El control de éste es exclusivamente por voz, no siendo necesario ningún otro controlador.
 
 # Menú principal
 En el menú principal se muestran las posibles opciones. El usuario debe decir el nombre de
@@ -16,8 +16,7 @@ cada una para seleccionarlas.
 A continuación se describe la interfaz del juego.
 
 * Arriba a la izquierda se ven las **vidas** restantes.
-* Arriba a la derecha se muestra el **tiempo** restante para responder correctamente la señal
-* actual.
+* Arriba a la derecha se muestra el **tiempo** restante para responder correctamente la señal actual.
 * Abajo a la izquierda, el texto **”Salir”** indica que se puede volver al menú principal pronunciando dicha palabra.
 * Abajo a la derecha se muestra la **puntuación** acumulada por el jugador.
 * En medio de la pantalla aparecen las **señales** que el jugador debe decir.
